@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sama Ashour | Front-End Developer</title>
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+</head>
+
+<body>
+
+    <!-- navbar section -->
+    <nav class="navbar navbar-expand-lg bg-black fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-2" href="#">Sama</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase text-white text-decoration-underline link-underline link-underline-danger link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" href="#home">home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase text-white text-decoration-underline link-underline link-underline-danger link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" href="#about">about</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase text-white text-decoration-underline link-underline link-underline-danger link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" href="#services">services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase text-white text-decoration-underline link-underline link-underline-danger link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" href="#work">work</a>
+                    </li>
+
+                    <!-- dropdown with a deep (nested) dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-uppercase text-white" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                            Drop down
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Drop Down 1</a></li>
+
+                            <!-- Deep dropdown -->
+                            <li class="dropstart">
+                                <a class="dropdown-item dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Deep Drop Down</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Front End Developer</a></li>
+                                    <li><a class="dropdown-item" href="#">Software Engineering</a></li>
+                                    <li><a class="dropdown-item" href="#">UI UX Designer</a></li>
+                                </ul>
+                            </li>
+
+                            <li><a class="dropdown-item" href="#">Drop Down 2</a></li>
+                            <li><a class="dropdown-item" href="#">Drop Down 3</a></li>
+                            <li><a class="dropdown-item" href="#">Drop Down 4</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase text-white text-decoration-underline link-underline link-underline-danger link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2" href="#contact">contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- header section -->
+    <header class="position-relative overflow-hidden vh-100 d-flex justify-content-center align-items-center" id="home">
+        <img src="Images/sdfdsf.png" alt="" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-50"></div>
+
+        <div class="position-relative text-center text-white px-3">
+            <h1 class="display-3">I am Sama Ashour</h1>
+            <span id="typing" class="fs-3 fw-semibold"></span><span class="placeholder-glow"><span class="placeholder bg-transparent fs-3 fw-light pe-none">|</span></span>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- about section -->
+        <section id="about" class="pt-4 mt-4 pt-lg-5 mt-lg-5">
+            <div class="container shadow-lg p-4 p-md-5">
+                <div class="row">
+
+                    <div class="col-12 col-lg-6">
+                        <div>
+                            <div class="row">
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <div>
+                                        <img src="Images/5900196986739167188.jpg" alt="Sama Ashour profile photo" class="img-fluid w-75">
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <div>
+                                        <ul class="list-unstyled">
+                                            <li class="my-3"><span class="fw-bold">Name: </span> Sama Ashour</li>
+                                            <li class="my-3"><span class="fw-bold">Profile: </span> Front-End Developer</li>
+                                            <li class="my-3"><span class="fw-bold">Email: </span>samaashour2505@gmail.com</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="my-4"> Skill </h3>
+
+                            <span class="fw-bold">HTML5</span>
+                            <div class="progress my-3" role="progressbar" aria-label="HTML5 skill" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+
+                            <span class="fw-bold">CSS3</span>
+                            <div class="progress my-3" role="progressbar" aria-label="CSS3 skill" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+
+                            <span class="fw-bold">Bootstrap</span>
+                            <div class="progress my-3" role="progressbar" aria-label="Bootstrap skill" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 75%"></div>
+                            </div>
+
+                            <span class="fw-bold">JavaScript</span>
+                            <div class="progress my-3" role="progressbar" aria-label="JavaScript skill" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6 mt-5 mt-lg-0">
+                        <div>
+                            <h2 class="mb-2">About Me</h2>
+                            <hr class="border-danger border-3 opacity-100 w-25 ms-0 mt-0 mb-4">
+                            <p class="lead">I am a second-year Computer and Information student and a Front-End Developer passionate about building modern, responsive, and user-friendly websites.</p>
+                            <p class="lead">I work with HTML, CSS, JavaScript, and Bootstrap, and I focus on clean layouts, responsive design, and a smooth user experience across different devices.</p>
+                            <p class="lead">I am also interested in Software Engineering and Artificial Intelligence, especially AI Agents, and I keep developing my skills through practical projects and continuous learning.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- services section -->
+        <section id="services" class="pt-4 mt-4 pt-lg-5 mt-lg-5 mb-5">
+            <div class="container">
+
+                <!-- Section Title -->
+                <div class="text-center mb-5">
+                    <h2>Services</h2>
+                    <p>What I can do for you</p>
+                    <div class="row justify-content-center">
+                        <div class="col-3 col-sm-2 col-md-1">
+                            <hr class="border-danger border-5 opacity-100 m-0">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+
+                    <!-- Service 1: Front-End Development -->
+                    <div class="col-12 col-md-4 mb-4">
+                        <div class="card text-center p-4 h-100">
+
+                            <!-- Service Icon -->
+                            <div class="row justify-content-center mb-4">
+                                <div class="col-4 col-sm-3 col-md-6 col-lg-4">
+                                    <div class="ratio ratio-1x1">
+                                        <span class="btn btn-outline-danger border-5 rounded-circle d-flex justify-content-center align-items-center p-0">
+                                            <i class="fa-solid fa-code"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="mb-3">Front-End Development</h3>
+
+                            <p>
+                                I build modern and interactive websites using
+                                HTML5, CSS3, JavaScript, and Bootstrap with clean
+                                and organized code.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Responsive Web Design -->
+                    <div class="col-12 col-md-4 mb-4">
+                        <div class="card text-center p-4 h-100">
+
+                            <!-- Service Icon -->
+                            <div class="row justify-content-center mb-4">
+                                <div class="col-4 col-sm-3 col-md-6 col-lg-4">
+                                    <div class="ratio ratio-1x1">
+                                        <span class="btn btn-outline-danger border-5 rounded-circle d-flex justify-content-center align-items-center p-0">
+                                            <i class="fa-solid fa-mobile-screen-button"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="mb-3">Responsive Web Design</h3>
+
+                            <p>
+                                I create responsive websites that work smoothly
+                                and look professional on desktops, tablets,
+                                and mobile devices.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Counter Section -->
+        <section id="counter" class="position-relative overflow-hidden py-5">
+            <img src="Images/sdfdsf.png" alt="" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-danger bg-opacity-50"></div>
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25"></div>
+
+            <div class="container position-relative py-5">
+                <div class="row g-4 text-center text-white">
+
+                    <!-- Item 1 -->
+                    <div class="col-6 col-lg-3">
+                        <div>
+                            <div class="row justify-content-center mb-3">
+                                <div class="col-6 col-lg-4">
+                                    <div class="ratio ratio-1x1">
+                                        <span class="rounded-circle border border-5 border-white d-flex justify-content-center align-items-center fs-2">
+                                            <i class="fa-solid fa-check"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="counter display-6 fw-bold mb-1" data-target="5">0</p>
+                                <span class="text-uppercase small fw-medium">Projects &amp; Practice</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="col-6 col-lg-3">
+                        <div>
+                            <div class="row justify-content-center mb-3">
+                                <div class="col-6 col-lg-4">
+                                    <div class="ratio ratio-1x1">
+                                        <span class="rounded-circle border border-5 border-white d-flex justify-content-center align-items-center fs-2">
+                                            <i class="fa-regular fa-journal-whills"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="counter display-6 fw-bold mb-1" data-target="2">0</p>
+                                <span class="text-uppercase small fw-medium">Year of Study</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="col-6 col-lg-3">
+                        <div>
+                            <div class="row justify-content-center mb-3">
+                                <div class="col-6 col-lg-4">
+                                    <div class="ratio ratio-1x1">
+                                        <span class="rounded-circle border border-5 border-white d-flex justify-content-center align-items-center fs-2">
+                                            <i class="fa-solid fa-user-group"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="counter display-6 fw-bold mb-1" data-target="4">0</p>
+                                <span class="text-uppercase small fw-medium">Core Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="col-6 col-lg-3">
+                        <div>
+                            <div class="row justify-content-center mb-3">
+                                <div class="col-6 col-lg-4">
+                                    <div class="ratio ratio-1x1">
+                                        <span class="rounded-circle border border-5 border-white d-flex justify-content-center align-items-center fs-2">
+                                            <i class="fa-solid fa-award"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="counter display-6 fw-bold mb-1" data-target="4">0</p>
+                                <span class="text-uppercase small fw-medium">Training &amp; Certificates</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="work" class="py-5 bg-light">
+            <div class="container">
+
+                <!-- Title Header -->
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="text-center mb-5">
+                            <h3 class="fw-bold display-5 text-uppercase">PORTFOLIO</h3>
+                            <p class="text-muted">Selected projects built during my learning journey and practical training.</p>
+                            <div class="row justify-content-center">
+                                <div class="col-3 col-sm-2 col-md-1">
+                                    <hr class="border-danger border-5 opacity-100 m-0">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Items -->
+                <div class="row g-4">
+
+                    <!-- Card 1 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="bg-white shadow-sm rounded-1 overflow-hidden h-100">
+                            <div class="overflow-hidden">
+                                <img src="Images/5936257033940177445.jpg" alt="Work 1" class="img-fluid w-100">
+                            </div>
+                            <div class="p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h2 class="h5 fw-bold mb-2">AURA</h2>
+                                    <div class="text-muted small">
+                                        <span class="text-primary">Front-End Website</span> / <span>HTML, CSS &amp; JavaScript</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal1" class="link-primary link-opacity-50-hover">
+                                        <i class="fa-regular fa-plus-square fs-2"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="bg-white shadow-sm rounded-1 overflow-hidden h-100">
+                            <div class="overflow-hidden">
+                                <img src="Images/Screenshot_28-8-2026_121440_localhost.jpeg" alt="Work 2" class="img-fluid w-100">
+                            </div>
+                            <div class="p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h2 class="h5 fw-bold mb-2">E-Commerce Marketplace</h2>
+                                    <div class="text-muted small">
+                                        <span class="text-primary">.NET Team Project</span> / <span>C# &amp; .NET</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal2" class="link-primary link-opacity-50-hover">
+                                        <i class="fa-regular fa-plus-square fs-2"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="bg-white shadow-sm rounded-1 overflow-hidden h-100">
+                            <div class="overflow-hidden">
+                                <img src="Images/5906614934894743556.jpg" alt="Work 3" class="img-fluid w-100">
+                            </div>
+                            <div class="p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h2 class="h5 fw-bold mb-2">FurniCasa Modern Furniture</h2>
+                                    <div class="text-muted small">
+                                        <span class="text-primary">Front End Project</span> / <span>HTML, CSS &amp; JavaScript</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal1" class="link-primary link-opacity-50-hover">
+                                        <i class="fa-regular fa-plus-square fs-2"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="bg-white shadow-sm rounded-1 overflow-hidden h-100">
+                            <div class="overflow-hidden">
+                                <img src="Images/5936257033940177433.jpg" alt="Work 4" class="img-fluid w-100">
+                            </div>
+                            <div class="p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h2 class="h5 fw-bold mb-2">Menu Page</h2>
+                                    <div class="text-muted small">
+                                        <span class="text-primary">Front End Project</span> / <span>18 Sep. 2018</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal1" class="link-primary link-opacity-50-hover">
+                                        <i class="fa-regular fa-plus-square fs-2"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="bg-white shadow-sm rounded-1 overflow-hidden h-100">
+                            <div class="overflow-hidden">
+                                <img src="Images/Screenshot_28-8-2026_1211_.jpeg" alt="Work 5" class="img-fluid w-100">
+                            </div>
+                            <div class="p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h2 class="h5 fw-bold mb-2">Bakery &amp; Pastry Shop</h2>
+                                    <div class="text-muted small">
+                                        <span class="text-primary">Web Design</span> / <span>18 Sep. 2018</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal1" class="link-primary link-opacity-50-hover">
+                                        <i class="fa-regular fa-plus-square fs-2"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="bg-white shadow-sm rounded-1 overflow-hidden h-100">
+                            <div class="overflow-hidden">
+                                <img src="Images/5890885201288695808.jpg" alt="Work 6" class="img-fluid w-100">
+                            </div>
+                            <div class="p-4 d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h2 class="h5 fw-bold mb-2">Front-End Practice Project</h2>
+                                    <div class="text-muted small">
+                                        <span class="text-primary">Web Design</span> / <span>18 Sep. 2018</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal1" class="link-primary link-opacity-50-hover">
+                                        <i class="fa-regular fa-plus-square fs-2"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal -->
+        <div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-bold" id="projectModalLabel">AURA - Project Details</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body">
+
+                        <!-- Carousel -->
+                        <div id="projectCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+                            <div class="carousel-inner rounded">
+                                <div class="carousel-item active">
+                                    <img src="Images/5936257033940177445.jpg" class="d-block w-100" alt="Project Image 1">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="Images/5936257033940177447.jpg" class="d-block w-100" alt="Project Image 2">
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+
+                        <!-- Details -->
+                        <h6 class="fw-bold text-primary">Project Details:</h6>
+                        <p class="text-muted">AURA is a front-end website project built with HTML5, CSS3, and JavaScript, with attention to responsive layout and user experience.</p>
+                        <ul class="list-unstyled">
+                            <li><strong>Categories:</strong> Front-End Development</li>
+                            <li><strong>Technologies:</strong> HTML5, CSS3, JavaScript</li>
+                            <li><strong>Project Link:</strong> <a href="https://samaashour2505-ops.github.io/AURA/" target="_blank" rel="noopener">View AURA</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="position-relative overflow-hidden py-5 mb-5 text-white text-center">
+            <img src="Images/sdfdsf.png" alt="" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-danger bg-opacity-50"></div>
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25"></div>
+
+            <div class="container position-relative py-5">
+
+                <!-- Bootstrap Carousel Container -->
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators position-relative mt-4">
+                        <button type="button" class="rounded-pill active" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" class="rounded-pill" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <!-- Slides Content -->
+                    <div class="carousel-inner">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div>
+                                <div class="row justify-content-center mb-3">
+                                    <div class="col-5 col-sm-3 col-md-2">
+                                        <div class="ratio ratio-1x1">
+                                            <img src="Images/Why-You-Should-Stick-To-Minimalism-In-Web-Development.jpg" alt="Learning Journey" class="rounded-circle object-fit-cover border border-5 border-white border-opacity-25 shadow-lg">
+                                        </div>
+                                    </div>
+                                </div>
+                                <h5 class="text-uppercase fw-bold mb-3 fs-4">Learning Journey</h5>
+                                <p class="lead mx-auto col-md-8 fw-light">
+                                    I enjoy learning through practical projects and turning new concepts into responsive, user-friendly interfaces.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div>
+                                <div class="row justify-content-center mb-3">
+                                    <div class="col-5 col-sm-3 col-md-2">
+                                        <div class="ratio ratio-1x1">
+                                            <img src="Images/sama.jpg" alt="My Goal" class="rounded-circle object-fit-cover border border-5 border-white border-opacity-25 shadow-lg">
+                                        </div>
+                                    </div>
+                                </div>
+                                <h5 class="text-uppercase fw-bold mb-3 fs-4">My Goal</h5>
+                                <p class="lead mx-auto col-md-8 fw-light">
+                                    My goal is to grow as a Software Engineer and explore how Artificial Intelligence can improve digital products.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="position-relative overflow-hidden py-5 mt-5">
+            <img src="Images/sdfdsf.png" alt="" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-danger bg-opacity-50"></div>
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-black bg-opacity-25"></div>
+
+            <div class="container position-relative py-5">
+                <div class="bg-white p-4 p-md-5 shadow-lg rounded-1">
+                    <div class="row g-5">
+
+                        <!-- Left Side: Send Message Form -->
+                        <div class="col-12 col-md-6">
+                            <div class="mb-4">
+                                <h5 class="fs-3 fw-bold mb-2">Send Message Us</h5>
+                                <hr class="border-danger border-3 opacity-100 w-25 ms-0 mt-0">
+                            </div>
+
+                            <form action="" method="post" role="form">
+                                <div class="mb-3">
+                                    <input type="text" name="name" class="form-control rounded-0 py-2" id="name" placeholder="Your Name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control rounded-0 py-2" name="email" id="email" placeholder="Your Email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control rounded-0 py-2" name="subject" id="subject" placeholder="Subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control rounded-0 py-2" name="message" rows="5" placeholder="Message" required></textarea>
+                                </div>
+                                <div class="text-center mt-4">
+                                    <button type="submit" class="btn btn-danger rounded-pill px-4 py-2 text-white">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Right Side: Get in Touch Info -->
+                        <div class="col-12 col-md-6">
+                            <div class="mb-4">
+                                <h5 class="fs-3 fw-bold mb-2">Get in Touch</h5>
+                                <hr class="border-danger border-3 opacity-100 w-25 ms-0 mt-0">
+                            </div>
+
+                            <p class="lead text-muted fs-6 mb-4">
+                                Feel free to reach out about front-end projects, collaboration, or learning opportunities. I am always open to connecting with people who enjoy building useful digital experiences.
+                            </p>
+
+                            <div class="text-muted">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <i class="fa-solid fa-location-dot text-primary me-2"></i> Egypt
+                                    </li>
+                                    <li class="mb-2">
+                                        <i class="fa-regular fa-envelope text-primary me-2"></i> samaashour2505@gmail.com
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Social Icons -->
+                            <div class="row g-2 mt-3">
+                                <div class="col-2 col-lg-1">
+                                    <div class="ratio ratio-1x1">
+                                        <a href="#https://www.facebook.com/share/1Je18gVphy/" class="btn btn-outline-danger border-3 rounded-circle d-flex justify-content-center align-items-center p-0" aria-label="Facebook profile"><i class="fa-brands fa-facebook-f"></i></a>
+                                    </div>
+                                </div>
+                                <div class="col-2 col-lg-1">
+                                    <div class="ratio ratio-1x1">
+                                        <a href="#https://www.linkedin.com/in/sama-ashour-b0a87b38b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" class="btn btn-outline-danger border-3 rounded-circle d-flex justify-content-center align-items-center p-0" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer></footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
